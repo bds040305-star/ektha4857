@@ -1,0 +1,516 @@
+:root {
+  --blue: #0765ba;
+  --ink: #222;
+  --muted: #888;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 14px;
+}
+
+.header {
+  height: 68px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.brand {
+  color: inherit;
+  font-family: "DM Serif Display", serif;
+  font-size: 31px;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header nav,
+.utility {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header a {
+  color: #222;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.utility {
+  margin-left: auto;
+  gap: 17px;
+}
+
+.header-book,
+.rooms button {
+  border: 0;
+  cursor: pointer;
+}
+
+.header-book {
+  padding: 12px 23px;
+  color: white;
+  background: var(--blue);
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+.title {
+  padding: 76px 0 50px;
+  text-align: center;
+}
+
+.title h1 {
+  margin: 0 0 4px;
+  font: 46px "DM Serif Display", serif;
+}
+
+.title p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.rooms,
+.booking {
+  max-width: 920px;
+  margin: auto;
+}
+
+.tabs {
+  display: flex;
+  margin-bottom: 35px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs button {
+  width: 50%;
+  padding: 14px;
+  color: #999;
+  background: white;
+  font-size: 16px;
+}
+
+.tabs .selected {
+  color: #222;
+  border-bottom: 2px solid #222;
+}
+
+.filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.filter button {
+  padding: 8px 17px;
+  color: #777;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+}
+
+.filter .on {
+  color: white;
+  background: #222;
+  border-color: #222;
+}
+
+.room {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 34px;
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #eee;
+}
+
+.room img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.room h2 {
+  margin: 16px 0;
+  font-size: 25px;
+}
+
+.room p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.room-bottom {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-top: 42px;
+}
+
+.room-price small {
+  color: #999;
+}
+
+.room-price b {
+  display: block;
+  font-size: 23px;
+}
+
+.book-btn {
+  padding: 11px 35px;
+  color: white;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 560px 272px;
+  gap: 28px;
+}
+
+.booking h3 {
+  margin: 8px 0 16px;
+  font-size: 14px;
+}
+
+.booking label {
+  display: block;
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+
+.booking em {
+  color: #e63946;
+  font-style: normal;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 13px;
+  margin-top: 7px;
+  color: #555;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font: 14px inherit;
+}
+
+textarea {
+  height: 162px;
+  resize: vertical;
+}
+
+.email {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.email input,
+.email select {
+  width: auto;
+  flex: 1;
+}
+
+.blue {
+  color: var(--blue);
+}
+
+.coupon {
+  display: flex;
+  gap: 10px;
+}
+
+.coupon button {
+  min-width: 122px;
+  margin-top: 7px;
+  color: var(--blue);
+  background: white;
+  border: 1px solid var(--blue);
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.radios {
+  display: flex;
+  gap: 16px;
+}
+
+.radios label {
+  margin: 0;
+}
+
+.notice {
+  padding: 14px;
+  color: #888;
+  background: #f0f0f0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.terms {
+  border: 1px solid #e5e5e5;
+}
+
+.terms label {
+  padding: 11px;
+  margin: 0;
+  font-size: 11px;
+}
+
+.terms button {
+  width: 100%;
+  padding: 10px;
+  color: #777;
+  background: white;
+  border: 0;
+  border-top: 1px solid #eee;
+  text-align: left;
+  font-size: 11px;
+}
+
+.terms b {
+  float: right;
+}
+
+.cancel {
+  display: flex;
+  padding: 16px;
+  margin-top: 40px;
+  border: 1px solid #e5e5e5;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.cancel b {
+  min-width: 100px;
+}
+
+.submit {
+  display: block;
+  width: 194px;
+  padding: 13px;
+  margin: 50px auto 80px;
+  color: white;
+  background: #888;
+  border: 0;
+  border-radius: 2px;
+}
+
+.summary {
+  height: 337px;
+  background: white;
+  box-shadow: 0 4px 18px #0002;
+}
+
+.summary h3 {
+  padding: 13px;
+  margin: 0;
+}
+
+.summary img {
+  width: 100%;
+  height: 132px;
+  object-fit: cover;
+}
+
+.summary div {
+  padding: 12px;
+}
+
+.summary p {
+  color: #999;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.complete {
+  max-width: 825px;
+  margin: 195px auto 180px;
+  text-align: center;
+}
+
+.check {
+  width: 62px;
+  height: 62px;
+  margin: auto;
+  color: white;
+  background: var(--blue);
+  border-radius: 50%;
+  font-size: 32px;
+  line-height: 60px;
+}
+
+.complete h2 {
+  margin: 30px;
+  font-size: 32px;
+}
+
+.complete > p {
+  color: #777;
+}
+
+.number {
+  padding: 16px;
+  margin: 28px 0;
+  background: #e1f0fd;
+}
+
+.number span {
+  display: block;
+  color: #777;
+}
+
+.number strong {
+  font: 30px "DM Serif Display", serif;
+}
+
+.complete dl {
+  margin: 0;
+  text-align: left;
+}
+
+.complete dl div {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 24px;
+  color: #999;
+  border-bottom: 1px solid #eee;
+}
+
+.complete dd {
+  margin: 0;
+  font-weight: bold;
+}
+
+.complete .notice {
+  margin: 38px 0;
+  text-align: left;
+}
+
+.complete-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.complete-actions button {
+  width: 240px;
+  padding: 15px;
+  color: var(--blue);
+  background: white;
+  border: 1px solid var(--blue);
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.complete-actions button:last-child {
+  color: white;
+  background: var(--blue);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  min-height: 280px;
+  padding: 55px max(10%, calc((100% - 920px) / 2));
+  color: #eee;
+  background: #1c1f21;
+  font-size: 10px;
+  line-height: 2;
+}
+
+.company {
+  margin-top: 90px;
+  color: #ccc;
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .header {
+    gap: 16px;
+    padding: 0 20px;
+  }
+
+  .header nav,
+  .utility > a {
+    display: none;
+  }
+
+  .utility {
+    gap: 0;
+  }
+
+  .header-book {
+    padding: 10px;
+  }
+
+  .title {
+    padding: 55px 0 35px;
+  }
+
+  .rooms,
+  .booking {
+    padding: 0 20px;
+  }
+
+  .room {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .booking-grid {
+    display: block;
+  }
+
+  .summary {
+    display: none;
+  }
+
+  .complete {
+    margin: 100px 20px;
+  }
+
+  .complete h2 {
+    font-size: 25px;
+  }
+
+  .complete-actions button {
+    width: 48%;
+  }
+
+  footer {
+    padding: 40px 25px;
+  }
+
+  .company {
+    display: none;
+  }
+}
