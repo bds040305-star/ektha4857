@@ -219,6 +219,7 @@ if (offerSliderElement && typeof Swiper !== "undefined") {
         }
     });
 
+    
     /*
      * 기존 카드 양옆 투명 버튼 연결
      */
